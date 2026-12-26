@@ -1,0 +1,25 @@
+{
+  "name": "athenous-meta-ad-library",
+  "displayName": "Athenous for Meta Ad Library",
+  "version": "1.0.0",
+  "description": "Study competitors' Facebook and Instagram ads that you paste or save from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief. Works on the ads you paste, with no account. Optional: connect Athenous to read ads you saved and public landing pages. Not made or endorsed by Meta.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-meta-ad-library",
+  "documentationUrl": "https://github.com/Athenous/athenous-meta-ad-library#readme",
+  "supportUrl": "https://athenous.io/contact/",
+  "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
+  "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
+  "repository": "https://github.com/Athenous/athenous-meta-ad-library",
+  "license": "CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "meta-ad-library",
+    "facebook-ad-library",
+    "competitor-ads",
+    "competitor-analysis",
+    "creative-brief"
+  ]
+}

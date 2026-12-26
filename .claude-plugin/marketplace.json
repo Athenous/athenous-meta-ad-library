@@ -1,0 +1,16 @@
+{
+  "name": "athenous-meta-ad-library",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Study competitors' Facebook and Instagram ads that you paste or save from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief."
+  },
+  "plugins": [
+    {
+      "name": "athenous-meta-ad-library",
+      "source": "./",
+      "description": "Study competitors' Facebook and Instagram ads that you paste or save from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief. Works on the ads you paste, with no account. Optional: connect Athenous to read ads you saved and public landing pages. Not made or endorsed by Meta."
+    }
+  ]
+}
