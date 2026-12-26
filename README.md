@@ -1,6 +1,6 @@
 # Athenous for Meta Ad Library
 
-Study competitors' Facebook and Instagram ads that you paste or save from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief. Paste your ads and get a short answer first, then the evidence behind it. No account is needed.
+Study competitors' Facebook and Instagram ads that you paste from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief. Paste your ads and get a short answer first, then the evidence behind it. No account is needed.
 
 Athenous is independent of Meta. Meta does not make, sponsor or endorse this plugin.
 
@@ -55,7 +55,7 @@ In Claude, open Plugins and search for "Athenous". In Claude Code:
 
 The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste.
 
-- **Reads:** with it, a skill can read ads you saved earlier with the Athenous Spy browser extension, and one public landing page at a time. This needs an API, Pro, Agency or Enterprise plan.
+- **Reads:** with it, a skill can read ads already saved in your Athenous workspace, and one public landing page at a time. This needs an API, Pro, Agency or Enterprise plan.
 - **Does not give:** live search of the library, spend, clicks, sales, targeting.
 - **Other tools:** all Athenous plugins share one connector, so it has more tools than this plugin uses. After you approve a preview, some can save drafts, notes and research. On API, Agency and Enterprise plans, one can publish a Meta campaign, which can start ad spend, only after a person approves that exact campaign in Athenous. No skill in this plugin saves or publishes anything.
 

@@ -44,7 +44,7 @@ description: "Compares the messages and offers of several brands from their Meta
 
 ## If Athenous is connected
 
-This skill works without it. When the session lists Athenous tools, use `spy_list_competitors` and `spy_get_competitor` to read ads the user saved with the Athenous Spy browser extension, and `spy_analyze_url` to read one public landing page. These tools give no live search of the library, spend, clicks, sales, targeting. Say so when it matters. If a tool is missing or refused, continue with the user's files.
+This skill works without it. When the session lists Athenous tools, use `spy_list_competitors` and `spy_get_competitor` to read ads already saved in the workspace, and `spy_analyze_url` to read one public landing page. These tools give no live search of the library, spend, clicks, sales, targeting. Say so when it matters. If a tool is missing or refused, continue with the user's files.
 
 ## If the user has no data yet
 

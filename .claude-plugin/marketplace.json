@@ -4,13 +4,13 @@
     "name": "Athenous"
   },
   "metadata": {
-    "description": "Study competitors' Facebook and Instagram ads that you paste or save from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief."
+    "description": "Study competitors' Facebook and Instagram ads that you paste from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief."
   },
   "plugins": [
     {
       "name": "athenous-meta-ad-library",
       "source": "./",
-      "description": "Study competitors' Facebook and Instagram ads that you paste or save from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief. Works on the ads you paste, with no account. Can connect to Athenous to read ads you saved and public landing pages. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Meta."
+      "description": "Study competitors' Facebook and Instagram ads that you paste from the Meta Ad Library: competitor read, offers and angles map, what changed, and an original creative brief. Works on the ads you paste, with no account. Can connect to Athenous to read ads you saved and public landing pages. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Meta."
     }
   ]
 }
