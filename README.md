@@ -40,26 +40,27 @@ To collect it, you can use this free page, without an account: [Meta Ad Library 
 | Read the page behind the ad | You paste it | Claude reads the public page |
 | Move to an ad | You start from the brief | Campaign brief and drafts in the same place |
 
-The Free plan costs nothing. Connecting Claude needs a paid plan: Starter, Pro and Agency have a 7-day free trial. [See the plans](https://athenous.io/pricing/?utm_source=github&utm_medium=readme&utm_campaign=athenous-meta-ad-library).
+The skills work without an account. What the connection adds, and the plan it needs, is under "What the connection can do". [See the plans](https://athenous.io/pricing/?utm_source=github&utm_medium=readme&utm_campaign=athenous-meta-ad-library).
 
-## Install
+## Add it to Claude
 
-In Claude, open Plugins and search for "Athenous". In Claude Code:
-
-```
-/plugin marketplace add Athenous/athenous-meta-ad-library
-/plugin install athenous-meta-ad-library@athenous-meta-ad-library
-```
+In Claude, open Plugins and search for "Athenous".
 
 ## What the connection can do
 
-The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste.
+The plugin includes the hosted Athenous connector. It stays off until you sign in and choose one workspace. There is no API key to paste.
 
-- **Reads:** with it, a skill can read ads already saved in your Athenous workspace, and one public landing page at a time. This needs an API, Pro, Agency or Enterprise plan.
+- **Reads:** with it, a skill can read ads already saved in your Athenous workspace, on every plan. Reading one public landing page at a time needs an API, Pro, Agency or Enterprise plan and uses the AI allowance of the plan.
 - **Does not give:** live search of the library, spend, clicks, sales, targeting.
-- **Other tools:** all Athenous plugins share one connector, so it has more tools than this plugin uses. After you approve a preview, some can save drafts, notes and research. On API, Agency and Enterprise plans, one can publish a Meta campaign, which can start ad spend, only after a person approves that exact campaign in Athenous. No skill in this plugin saves or publishes anything.
 
-Without a connection, the plugin sends nothing to Athenous. It has no scripts and no tracking.
+All Athenous plugins share one connector, so it has more tools than this plugin uses. No skill in this plugin publishes anything. A skill saves a post draft only when you ask for it. When you ask Claude to use the other tools, they can:
+
+- **Save, after you approve a preview:** post drafts, brand voice, inbox notes and status, research, watchlists, reports and briefs. They can also refresh the synced results. Some plans can also save campaign drafts and automation rules. A rule is always saved switched off, and a person turns it on in Athenous.
+- **Fetch:** the Athenous server reads a public page when you ask for its analysis.
+- **Publish one thing, a Meta campaign, which can start ad spend.** This is on API, Agency and Enterprise plans only, and only after a person approves that exact campaign and allows publishing in Athenous.
+- **Never:** publish or delete a post, send a reply, change a live budget, pay a bill, or change who has access.
+
+Without a connection, the plugin sends nothing to Athenous. The plugin itself has no scripts and collects no data. The links to our website in this file and on the plugin's page carry a campaign tag, so we know that a visit came from this plugin.
 
 ## Links
 
